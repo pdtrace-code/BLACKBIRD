@@ -1,0 +1,1 @@
+Upload all HTML files and logo.png to the root of BLACKBIRD. Open index.html via GitHub Pages. Director opens director.html separately. Alpha vault code 7294. Clues and finale placeholders. Progress saved per browser under bb-alpha1. To restart clear site storage. No real security or live synchronization. Music and cat photos not included.
