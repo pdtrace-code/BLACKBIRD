@@ -5,4 +5,4 @@ const matrix=['1C', 'E9', '1C', 'E9', '14', '55', '55', '14', '1C', '55', '14', 
 
 function report(){if(window.parent!==window)window.parent.postMessage({type:'bb-complete',mission:1},location.origin);else location.href='index.html';}
 
-</script></html>
+window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===parent&&e.data?.type==='bb-audio'){sound=!e.data.muted;$('mute').textContent=sound?'SOUND ON':'SOUND OFF'}});</script></html>

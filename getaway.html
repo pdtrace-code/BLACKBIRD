@@ -5,4 +5,4 @@ function frame(t){if(!running)return;let dt=Math.min(.05,(t-last)/1000);last=t;e
 
 function report(){if(window.parent!==window)window.parent.postMessage({type:'bb-complete',mission:0},location.origin);else location.href='index.html';}
 document.getElementById('continue').addEventListener('click',()=>report());
-</script></html>
+window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===parent&&e.data?.type==='bb-audio'){muted=e.data.muted;$('mute').textContent=muted?'Sound off':'Sound on'}});</script></html>
